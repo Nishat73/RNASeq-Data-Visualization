@@ -1,2 +1,2 @@
-# RNASeq-Data-Visualization
+# RNASeq-Data-expression analysis
 RNASeq
